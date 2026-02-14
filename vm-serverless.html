@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>VM vs Serverless - Cloud Docs</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+<header>
+    <h1>Cloud Documentation</h1>
+    <div id="themeToggle" style="cursor:pointer; font-size:22px;">🌙</div>
+</header>
+
+<!-- ===== MAIN LAYOUT WRAPPER ===== -->
+<div class="container">
+
+<nav class="sidebar">
+  <h2>Cloud Docs</h2>
+
+  <p class="sidebar-section">Introduction</p>
+  <ul>
+    <li><a href="index.html">What is Cloud?</a></li>
+
+  </ul>
+
+  <p class="sidebar-section">Topics</p>
+  <ul>
+    <li><a href="service-models.html">IaaS, PaaS, SaaS</a></li>
+    <li><a href="datacenter.html">Data Center</a></li>
+    <li><a href="virtualization.html">Virtualization vs Containers</a></li>
+    <li><a href="regions.html">Region & Availability</a></li>
+    <li><a href="vm-serverless.html" class="active" >VM vs Serverless</a></li>
+    <li><a href="storage.html">Cloud Storage</a></li>
+    <li><a href="cdn.html">CDN</a></li>
+  </ul>
+</nav>
+
+<main class="content">
+    <h1>Virtual Machines (VM) vs Serverless Computing</h1>
+  <p>
+    In cloud computing, applications can be deployed using different
+    compute models. Two commonly used approaches are Virtual Machines (VMs)
+    and Serverless Computing. Both provide ways to run applications in the cloud,
+    but they differ in management, scalability, and operational responsibility.
+  </p>
+
+  <img
+    src="assests/images/vm vs serverless.jpg"
+    alt="VM vs Serverless Architecture Diagram"
+  >
+
+  <h3>What is a Virtual Machine (VM)?</h3>
+
+  <p>
+    A Virtual Machine (VM) is a software-based computer that runs on a physical
+    server using virtualization technology. Each VM has its own operating system,
+    CPU allocation, memory, and storage.
+  </p>
+
+  <p>
+    In this model, the user is responsible for managing the operating system,
+    installing software, configuring security, and handling updates.
+  </p>
+
+  <h4>Key Characteristics of Virtual Machines</h4>
+  <ul>
+    <li>Full control over operating system</li>
+    <li>User manages scaling and maintenance</li>
+    <li>Suitable for long-running applications</li>
+    <li>Higher operational responsibility</li>
+  </ul>
+
+  <img
+    src="assests/images/virtual-machines.jpg"
+    alt="Virtual Machine Architecture"
+  >
+
+  <h3>What is Serverless Computing?</h3>
+
+  <p>
+    Serverless computing is a cloud execution model where developers write and
+    deploy code without managing servers. The cloud provider automatically handles
+    infrastructure, scaling, and resource allocation.
+  </p>
+
+  <p>
+    Despite the name “serverless,” servers are still used — but their management
+    is fully handled by the cloud provider.
+  </p>
+
+  <h4>Key Characteristics of Serverless</h4>
+  <ul>
+    <li>No server management required</li>
+    <li>Automatic scaling</li>
+    <li>Pay only for execution time</li>
+    <li>Ideal for event-driven applications</li>
+  </ul>
+
+  <img
+    src="assests/images/serverless.jpg"
+    alt="Serverless Architecture Diagram"
+  >
+
+  <h3>Comparison Between VM and Serverless</h3>
+
+  <table>
+    <tr>
+      <th>Feature</th>
+      <th>Virtual Machine</th>
+      <th>Serverless</th>
+    </tr>
+    <tr>
+      <td>Server Management</td>
+      <td>User manages servers</td>
+      <td>Provider manages servers</td>
+    </tr>
+    <tr>
+      <td>Scaling</td>
+      <td>Manual or configured</td>
+      <td>Automatic</td>
+    </tr>
+    <tr>
+      <td>Cost Model</td>
+      <td>Pay for running VM time</td>
+      <td>Pay per execution</td>
+    </tr>
+    <tr>
+      <td>Best For</td>
+      <td>Long-running systems</td>
+      <td>Event-driven workloads</td>
+    </tr>
+    <tr>
+      <td>Maintenance</td>
+      <td>High responsibility</td>
+      <td>Minimal responsibility</td>
+    </tr>
+  </table>
+
+  <h3>When to Use VM vs Serverless</h3>
+
+  <ul>
+    <li><strong>Use Virtual Machines:</strong> When full control over the operating
+      system is required or when running legacy applications.</li>
+    <li><strong>Use Serverless:</strong> When building scalable applications that
+      respond to events such as file uploads, API requests, or database updates.</li>
+  </ul>
+
+  <h3>Related Concept: Auto Scaling</h3>
+
+  <p>
+    Auto scaling automatically adjusts computing resources based on traffic or
+    workload demand. Serverless computing performs automatic scaling by default,
+    whereas VMs require manual configuration or scaling groups.
+  </p>
+
+  <h3>Conclusion</h3>
+
+  <p>
+    Both Virtual Machines and Serverless computing provide powerful ways to run
+    applications in the cloud. Virtual Machines offer greater control and flexibility,
+    while Serverless computing simplifies infrastructure management and enables
+    automatic scaling. The choice depends on application requirements, workload type,
+    and operational preferences.
+  </p>
+   </main>
+    </div>
+  <!-- ===== FOOTER ===== -->
+<footer>
+    © 2026 Cloud Documentation | Built by Raashi Nahata
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+  

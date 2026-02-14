@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CDN - Cloud Docs</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ===== HEADER ===== -->
+<header>
+    <h1>Cloud Documentation</h1>
+    <div id="themeToggle" style="cursor:pointer; font-size:22px;">🌙</div>
+</header>
+
+<!-- ===== MAIN LAYOUT WRAPPER ===== -->
+<div class="container">
+ <nav class="sidebar">
+  <h2>Cloud Docs</h2>
+
+  <p class="sidebar-section">Introduction</p>
+  <ul>
+      <li><a href="index.html">What is Cloud?</a></li>
+  </ul>
+
+  <p class="sidebar-section">Topics</p>
+  <ul>
+    <li><a href="service-models.html">IaaS, PaaS, SaaS</a></li>
+    <li><a href="datacenter.html">Data Center</a></li>
+    <li><a href="virtualization.html">Virtualization vs Containers</a></li>
+    <li><a href="regions.html">Region & Availability</a></li>
+    <li><a href="vm-serverless.html">VM vs Serverless</a></li>
+    <li><a href="storage.html">Cloud Storage</a></li>
+    <li><a href="cdn.html" class="active" >CDN</a></li>
+  </ul>
+</nav>
+
+<main class="content">
+    <h2>Content Delivery Network (CDN)</h2>
+
+  <p>
+    A Content Delivery Network (CDN) is a distributed network of servers
+    located in multiple geographic locations. It is designed to deliver web
+    content such as images, videos, scripts, and web pages to users quickly
+    and efficiently.
+  </p>
+
+  <p>
+    Instead of serving content from a single central server, a CDN stores
+    cached copies of content on multiple edge servers around the world.
+    When a user requests content, it is delivered from the nearest server,
+    reducing latency and improving performance.
+  </p>
+
+  <img
+    src="assests/images/cdn.jpg"
+    alt="CDN Working Diagram"
+  >
+
+  <h3>How a CDN Works</h3>
+
+  <p>
+    When a website uses a CDN, static content is replicated and stored across
+    several edge locations. These edge servers are strategically placed near
+    users in different regions.
+  </p>
+
+  <ul>
+    <li>User sends a request to access a website</li>
+    <li>The request is routed to the nearest edge server</li>
+    <li>The edge server delivers cached content</li>
+    <li>If content is not cached, it retrieves it from the origin server</li>
+  </ul>
+
+  <p>
+    This process significantly reduces the distance data must travel,
+    improving loading speed and overall user experience.
+  </p>
+
+  <img
+    src="assests/images/cdn architecture.jpg"
+    alt="CDN Architecture Diagram"
+  >
+
+  <h3>Key Components of a CDN</h3>
+
+  <ul>
+    <li><strong>Origin Server:</strong> The main server where original content is stored.</li>
+    <li><strong>Edge Servers:</strong> Distributed servers that cache and deliver content.</li>
+    <li><strong>Caching Mechanism:</strong> Stores frequently requested content for faster delivery.</li>
+    <li><strong>Routing System:</strong> Directs users to the nearest available server.</li>
+  </ul>
+
+  <h3>Benefits of Using a CDN</h3>
+
+  <ul>
+    <li>Reduced latency and faster load times</li>
+    <li>Improved website performance</li>
+    <li>Lower bandwidth costs</li>
+    <li>High availability and reliability</li>
+    <li>Enhanced security against DDoS attacks</li>
+  </ul>
+
+  <h3>Use Cases of CDN</h3>
+
+  <ul>
+    <li>Streaming video and audio content</li>
+    <li>Delivering website images and static files</li>
+    <li>Online gaming platforms</li>
+    <li>Large-scale e-commerce websites</li>
+  </ul>
+
+  <h3>Conclusion</h3>
+
+  <p>
+    A Content Delivery Network is an essential component of modern cloud-based
+    applications. By distributing content across multiple locations, CDNs
+    improve speed, reliability, and user experience. They play a crucial role
+    in supporting high-traffic websites and global applications.
+  </p>
+</main>
+ </div>
+  <!-- ===== FOOTER ===== -->
+<footer>
+    © 2026 Cloud Documentation | Built by Raashi Nahata
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cloud Storage - Cloud Docs</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+<header>
+    <h1>Cloud Documentation</h1>
+    <div id="themeToggle" style="cursor:pointer; font-size:22px;">🌙</div>
+</header>
+
+<!-- ===== MAIN LAYOUT WRAPPER ===== -->
+<div class="container">
+
+<nav class="sidebar">
+  <h2>Cloud Docs</h2>
+
+  <p class="sidebar-section">Introduction</p>
+  <ul>
+      <li><a href="index.html">What is Cloud?</a></li>
+  </ul>
+
+  <p class="sidebar-section">Topics</p>
+  <ul>
+    <li><a href="service-models.html">IaaS, PaaS, SaaS</a></li>
+    <li><a href="datacenter.html">Data Center</a></li>
+    <li><a href="virtualization.html">Virtualization vs Containers</a></li>
+    <li><a href="regions.html">Region & Availability</a></li>
+    <li><a href="vm-serverless.html">VM vs Serverless</a></li>
+    <li><a href="storage.html" class="active">Cloud Storage</a></li>
+    <li><a href="cdn.html">CDN</a></li>
+  </ul>
+</nav>
+
+<main class="content">
+    <h1>Cloud Storage</h1>
+
+  <p>
+    Cloud storage is a cloud computing model that allows data to be stored on
+    remote servers and accessed over the internet. Instead of storing data on
+    local hard drives or physical servers, users can store and retrieve data
+    from cloud providers on demand.
+  </p>
+
+  <p>
+    Cloud storage provides scalable, secure, and cost-effective solutions for
+    storing large volumes of data. It is widely used by individuals,
+    businesses, and organizations for backups, file sharing, and application data storage.
+  </p>
+
+  <img
+    src="assests/images/cloud storage.jpg"
+    alt="Cloud Storage Architecture Diagram"
+  >
+
+  <h3>How Cloud Storage Works</h3>
+
+  <p>
+    When a user uploads data to the cloud, it is stored in multiple servers
+    across different data centers. These servers are connected through secure
+    networks, ensuring data redundancy and availability.
+  </p>
+
+  <p>
+    Cloud providers manage the hardware, maintenance, and replication of data,
+    while users access their files through web interfaces, APIs, or applications.
+  </p>
+
+  <h3>Types of Cloud Storage</h3>
+
+  <h4>1. Object Storage</h4>
+  <p>
+    Object storage stores data as objects along with metadata and a unique identifier.
+    It is ideal for storing large files such as images, videos, backups, and logs.
+  </p>
+
+  <ul>
+    <li>Highly scalable</li>
+    <li>Cost-effective for large data</li>
+    <li>Commonly used for media storage and backups</li>
+  </ul>
+
+  <h4>2. Block Storage</h4>
+  <p>
+    Block storage divides data into fixed-size blocks and stores them separately.
+    It is commonly used with virtual machines and databases that require high performance.
+  </p>
+
+  <ul>
+    <li>High performance</li>
+    <li>Low latency</li>
+    <li>Suitable for databases and enterprise applications</li>
+  </ul>
+
+  <h4>3. File Storage</h4>
+  <p>
+    File storage organizes data in a hierarchical file and folder structure.
+    It is commonly used for shared storage systems where multiple users need access.
+  </p>
+
+  <ul>
+    <li>Easy to manage</li>
+    <li>Supports shared access</li>
+    <li>Suitable for team collaboration</li>
+  </ul>
+
+  <img
+    src="assests/images/types of storage.jpg"
+    alt="Types of Cloud Storage Diagram"
+  >
+
+  <h3>Benefits of Cloud Storage</h3>
+
+  <ul>
+    <li><strong>Scalability:</strong> Storage capacity can be increased as needed.</li>
+    <li><strong>Cost efficiency:</strong> Pay only for the storage used.</li>
+    <li><strong>Durability:</strong> Data is replicated across multiple servers.</li>
+    <li><strong>Accessibility:</strong> Access data from anywhere with internet.</li>
+    <li><strong>Security:</strong> Encryption and access control mechanisms protect data.</li>
+  </ul>
+
+  <h3>Use Cases of Cloud Storage</h3>
+
+  <ul>
+    <li>Data backup and disaster recovery</li>
+    <li>Hosting website content and media files</li>
+    <li>Storing application and database data</li>
+    <li>File sharing and collaboration</li>
+  </ul>
+
+  <h3>Examples of Cloud Storage Services</h3>
+
+  <ul>
+    <li>Online file storage platforms</li>
+    <li>Enterprise backup solutions</li>
+    <li>Cloud-based document management systems</li>
+  </ul>
+
+  <h3>Conclusion</h3>
+
+  <p>
+    Cloud storage is a fundamental component of cloud computing that enables
+    flexible, scalable, and reliable data management. By offering different
+    storage types such as object, block, and file storage, cloud providers
+    support a wide range of applications and business needs.
+  </p>
+  
+</main>
+ </div>
+  <!-- ===== FOOTER ===== -->
+<footer>
+    © 2026 Cloud Documentation | Built by Raashi Nahata
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

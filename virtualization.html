@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Virtualization & Containers - Cloud Docs</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+<header>
+    <h1>Cloud Documentation</h1>
+    <div id="themeToggle" style="cursor:pointer; font-size:22px;">🌙</div>
+</header>
+
+<!-- ===== MAIN LAYOUT WRAPPER ===== -->
+<div class="container">
+
+<nav class="sidebar">
+  <h2>Cloud Docs</h2>
+
+  <p class="sidebar-section">Introduction</p>
+  <ul>
+    <li><a href="index.html">What is Cloud?</a></li>
+
+  </ul>
+
+  <p class="sidebar-section">Topics</p>
+  <ul>
+    <li><a href="service-models.html">IaaS, PaaS, SaaS</a></li>
+    <li><a href="datacenter.html">Data Center</a></li>
+    <li><a href="virtualization.html" class="active">Virtualization vs Containers</a></li>
+    <li><a href="regions.html">Region & Availability</a></li>
+    <li><a href="vm-serverless.html">VM vs Serverless</a></li>
+    <li><a href="storage.html">Cloud Storage</a></li>
+    <li><a href="cdn.html">CDN</a></li>
+  </ul>
+</nav>
+
+<main class="content">
+    <h1>Virtualization vs Containers</h1>
+
+  <p>
+    Virtualization and containers are two important technologies used in cloud
+    computing to efficiently utilize hardware resources. Both aim to run multiple
+    applications on the same system, but they differ significantly in how they
+    achieve this.
+  </p>
+
+  <p>
+    Understanding the difference between virtualization and containers helps in
+    choosing the right technology for deploying and managing applications in the cloud.
+  </p>
+
+  <img
+    src="assests/images/vm.jpg"
+    alt="Virtual Machines vs Containers Architecture Diagram"
+  >
+
+  <h3>Virtualization</h3>
+
+  <p>
+    Virtualization is a technology that allows multiple virtual machines (VMs)
+    to run on a single physical machine using a software layer called a hypervisor.
+    Each virtual machine has its own operating system, libraries, and applications.
+  </p>
+
+  <p>
+    Since each virtual machine runs a full operating system, virtualization
+    provides strong isolation but consumes more system resources.
+  </p>
+  <p>
+  A hypervisor is a software layer that enables virtualization by allowing
+  multiple virtual machines to share the same physical hardware. It manages
+  resource allocation such as CPU, memory, and storage among virtual machines.
+</p>
+
+  <h4>Key Characteristics of Virtualization</h4>
+  <ul>
+    <li>Each virtual machine has its own operating system</li>
+    <li>Uses a hypervisor to manage virtual machines</li>
+    <li>Higher resource consumption</li>
+    <li>Slower startup time</li>
+    <li>Strong isolation between applications</li>
+  </ul>
+
+
+  <img
+    src="assests/images/virtual-machines.jpg"
+    alt="Virtualization Architecture Diagram"
+  >
+
+  <h3>Containers</h3>
+
+  <p>
+    Containers are a lightweight alternative to virtualization. Instead of running
+    a full operating system for each application, containers share the host operating
+    system kernel while packaging the application along with its dependencies.
+  </p>
+
+  <p>
+    This makes containers faster to start, more efficient in resource usage, and
+    ideal for modern cloud-native and microservices-based applications.
+  </p>
+  <p>
+  In cloud environments, containers are often managed using orchestration tools
+  that automate deployment, scaling, and management of containerized applications.
+</p>
+
+
+  <h4>Key Characteristics of Containers</h4>
+  <ul>
+    <li>Share the host operating system kernel</li>
+    <li>Lightweight and fast</li>
+    <li>Lower resource usage</li>
+    <li>Quick startup time</li>
+    <li>Ideal for scalable applications</li>
+  </ul>
+
+  <img
+    src="assests/images/container.jpg"
+    alt="Container Architecture Diagram"
+  >
+
+  <h3>Comparison Between Virtualization and Containers</h3>
+
+  <table>
+    <tr>
+      <th>Feature</th>
+      <th>Virtualization</th>
+      <th>Containers</th>
+    </tr>
+    <tr>
+      <td>Operating System</td>
+      <td>Separate OS for each VM</td>
+      <td>Shared OS kernel</td>
+    </tr>
+    <tr>
+      <td>Resource Usage</td>
+      <td>High</td>
+      <td>Low</td>
+    </tr>
+    <tr>
+      <td>Startup Time</td>
+      <td>Slow</td>
+      <td>Fast</td>
+    </tr>
+    <tr>
+      <td>Performance</td>
+      <td>Moderate</td>
+      <td>High</td>
+    </tr>
+    <tr>
+      <td>Use Case</td>
+      <td>Legacy applications, strong isolation</td>
+      <td>Microservices, cloud-native apps</td>
+    </tr>
+  </table>
+
+  <h3>Conclusion</h3>
+
+  <p>
+    Both virtualization and containers play an important role in cloud computing.
+    Virtualization is suitable when strong isolation and full control over the
+    operating system are required, while containers are preferred for lightweight,
+    scalable, and fast application deployment. Choosing between them depends on
+    application requirements and system design.
+  </p>
+ </main>
+  </div>
+  <!-- ===== FOOTER ===== -->
+<footer>
+    © 2026 Cloud Documentation | Built by Raashi Nahata
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

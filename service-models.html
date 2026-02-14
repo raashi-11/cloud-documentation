@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Service Model- Cloud Docs</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+<header>
+    <h1>Cloud Documentation</h1>
+    <div id="themeToggle" style="cursor:pointer; font-size:22px;">🌙</div>
+</header>
+
+<!-- ===== MAIN LAYOUT WRAPPER ===== -->
+<div class="container">
+
+<nav class="sidebar">
+  <h2>Cloud Docs</h2>
+
+  <p class="sidebar-section">Introduction</p>
+  <ul>
+      <li><a href="index.html">What is Cloud?</a></li>
+  </ul>
+
+  <p class="sidebar-section">Topics</p>
+  <ul>
+    <li><a href="service-models.html" class="active">IaaS, PaaS, SaaS</a></li>
+    <li><a href="datacenter.html">Data Center</a></li>
+    <li><a href="virtualization.html">Virtualization vs Containers</a></li>
+    <li><a href="regions.html">Region & Availability</a></li>
+    <li><a href="vm-serverless.html">VM vs Serverless</a></li>
+    <li><a href="storage.html">Cloud Storage</a></li>
+    <li><a href="cdn.html">CDN</a></li>
+  </ul>
+</nav>
+
+<main class="content">
+  <h1>Cloud Service Models</h1>
+  <p>
+    Cloud computing services are delivered using different service models.
+    These models define how much control the user has over the infrastructure
+    and how much responsibility is handled by the cloud service provider.
+    The three primary cloud service models are <strong>IaaS</strong>,
+    <strong>PaaS</strong>, and <strong>SaaS</strong>.
+  </p>
+
+  <p>
+    Each model is designed to serve different user needs, ranging from complete
+    control over infrastructure to ready-to-use software applications.
+  </p>
+
+  <img
+    src="assets/images/service models.jpg"
+    alt="Cloud Service Models Overview Diagram"
+  >
+
+  <!-- IaaS -->
+  <h3>Infrastructure as a Service (IaaS)</h3>
+
+  <p>
+    Infrastructure as a Service (IaaS) provides fundamental computing resources
+    such as virtual machines, storage, and networking over the internet.
+    Users are responsible for managing the operating system, applications,
+    and configurations, while the cloud provider manages the physical hardware.
+  </p>
+
+  <p><strong>Simple example:</strong> Renting a virtual computer where you
+    decide which operating system and software to install.</p>
+
+  <ul>
+    <li>High level of control</li>
+    <li>Flexible and scalable resources</li>
+    <li>User manages OS and applications</li>
+  </ul>
+
+  <img
+    src="assets/images/iaas.jpeg"
+    alt="IaaS Architecture Diagram"
+  >
+
+  <!-- PaaS -->
+  <h3>Platform as a Service (PaaS)</h3>
+
+  <p>
+    Platform as a Service (PaaS) provides a complete development environment
+    including operating systems, runtime environments, databases, and development
+    tools. Developers can focus on building and deploying applications without
+    worrying about infrastructure management.
+  </p>
+
+  <p><strong>Simple example:</strong> A ready-made platform where you just
+    write code and deploy your application.</p>
+
+  <ul>
+    <li>No infrastructure management</li>
+    <li>Faster application development</li>
+    <li>Ideal for developers</li>
+  </ul>
+
+  <img
+    src="assets/images/paas.jpg"
+    alt="PaaS Architecture Diagram"
+  >
+
+  <!-- SaaS -->
+  <h3>Software as a Service (SaaS)</h3>
+
+  <p>
+    Software as a Service (SaaS) delivers fully functional software applications
+    over the internet. Users do not need to install or manage the software, as
+    everything is handled by the cloud service provider.
+  </p>
+
+  <p><strong>Simple example:</strong> Using an online application directly
+    through a web browser.</p>
+
+  <ul>
+    <li>No installation required</li>
+    <li>Accessible from anywhere</li>
+    <li>Managed entirely by the provider</li>
+  </ul>
+
+  <img
+    src="assets/images/saas.jpg"
+    alt="SaaS Architecture Diagram"
+  >
+
+  <!-- Comparison Table -->
+  <h3>Comparison of Cloud Service Models</h3>
+
+  <table>
+    <tr>
+      <th>Feature</th>
+      <th>IaaS</th>
+      <th>PaaS</th>
+      <th>SaaS</th>
+    </tr>
+    <tr>
+      <td>User Control</td>
+      <td>High</td>
+      <td>Medium</td>
+      <td>Low</td>
+    </tr>
+    <tr>
+      <td>Infrastructure Management</td>
+      <td>User</td>
+      <td>Provider</td>
+      <td>Provider</td>
+    </tr>
+    <tr>
+      <td>Target Users</td>
+      <td>System administrators</td>
+      <td>Developers</td>
+      <td>End users</td>
+    </tr>
+    <tr>
+      <td>Ease of Use</td>
+      <td>Complex</td>
+      <td>Moderate</td>
+      <td>Very Easy</td>
+    </tr>
+  </table>
+
+  <!-- Conclusion -->
+  <h3>Conclusion</h3>
+
+  <p>
+    Cloud service models provide flexibility by offering different levels of
+    control and responsibility. Choosing the right model depends on the user's
+    requirements, technical expertise, and business needs. Together, IaaS,
+    PaaS, and SaaS form the foundation of modern cloud computing services.
+  </p>
+</main>
+ </div>
+  <!-- ===== FOOTER ===== -->
+<footer>
+    © 2026 Cloud Documentation | Built by Raashi Nahata
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
